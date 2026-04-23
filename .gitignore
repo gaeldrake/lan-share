@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.dll
+*.exe
+build/
+dist/
+.idea/
+.vscode/
+*.log
+Received/

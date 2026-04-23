@@ -1,0 +1,1 @@
+"""LAN Share - peer-to-peer file transfer over LAN."""
